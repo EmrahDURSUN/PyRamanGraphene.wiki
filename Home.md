@@ -67,7 +67,7 @@ Fit 2D peaks using Pseudo-Voigt and Lorentzian models, then visualize results:
 Contributions to PyRamanGraphene are welcome! If you have suggestions, bug reports, or would like to add features, please fork the repository and submit a pull request.
 
 ## License
-Specify the license under which PyRamanGraphene is distributed.
+GNU General Public License v3.0
 
 ## References
 [Data Science for Raman Spectroscopy - A Practical Example](https://github.com/nicocopez/Data-Science-for-Raman-spectroscopy-a-practical-example/blob/main/Workshop%20ML%20with%20Python%20-%20DS%20for%20Raman%20spectroscopy%20-%20An%20example%20by%20NCL.ipynb)
