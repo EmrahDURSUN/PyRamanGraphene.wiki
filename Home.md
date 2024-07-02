@@ -60,7 +60,7 @@ GRAPHENEPEAKS = [
 ### 3. Load and Parse Spectra Data
 Load Raman spectra data from file and prepare it for analysis:
 
-file_path = "./Data/RawData/SampleMapSpectrum.txt"
+`file_path = "./Data/RawData/SampleMapSpectrum.txt"`
 
 *  Read Raman shift values and spectra into a DataFrame
 *  Correct the Baseline and Normalize the spectra based on G peak intensity
@@ -82,5 +82,5 @@ Contributions to PyRamanGraphene are welcome! If you have suggestions, bug repor
 GNU General Public License v3.0
 
 ## References
-[Data Science for Raman Spectroscopy - A Practical Example](https://github.com/nicocopez/Data-Science-for-Raman-spectroscopy-a-practical-example/blob/main/Workshop%20ML%20with%20Python%20-%20DS%20for%20Raman%20spectroscopy%20-%20An%20example%20by%20NCL.ipynb)
-[International interlaboratory comparison of Raman spectroscopic analysis of CVD-grown graphene](https://doi.org/10.1088/2053-1583/ac6cf3)
+1. [Data Science for Raman Spectroscopy - A Practical Example](https://github.com/nicocopez/Data-Science-for-Raman-spectroscopy-a-practical-example/blob/main/Workshop%20ML%20with%20Python%20-%20DS%20for%20Raman%20spectroscopy%20-%20An%20example%20by%20NCL.ipynb)
+1. [International interlaboratory comparison of Raman spectroscopic analysis of CVD-grown graphene](https://doi.org/10.1088/2053-1583/ac6cf3)
