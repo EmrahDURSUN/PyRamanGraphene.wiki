@@ -48,7 +48,7 @@ GRAPHENEPEAKS = [
 ### 3. Load and Parse Spectra Data
 Load Raman spectra data from file and prepare it for analysis:
 
-file_path = "./Data/RawData/1615_rtAC_hotAc.txt"
+file_path = "./Data/RawData/SampleMapSpectrum.txt"
 
 *  Read Raman shift values and spectra into a DataFrame
 *  Normalize spectra based on G peak intensity
@@ -62,16 +62,13 @@ Fit 2D peaks using Pseudo-Voigt and Lorentzian models, then visualize results:
 * Calculate average spectra (raw and fitted)
 * Plot average raw and fitted spectra for Pseudo-Voigt and Lorentzian fits
 
-Example
-Provide a brief example demonstrating how to use PyRamanGraphene with sample data:
-`Example code snippet demonstrating usage`
 
-Contributing
+## Contributing
 Contributions to PyRamanGraphene are welcome! If you have suggestions, bug reports, or would like to add features, please fork the repository and submit a pull request.
 
-License
+## License
 Specify the license under which PyRamanGraphene is distributed.
 
-References
+## References
 [Data Science for Raman Spectroscopy - A Practical Example](https://github.com/nicocopez/Data-Science-for-Raman-spectroscopy-a-practical-example/blob/main/Workshop%20ML%20with%20Python%20-%20DS%20for%20Raman%20spectroscopy%20-%20An%20example%20by%20NCL.ipynb)
 [International interlaboratory comparison of Raman spectroscopic analysis of CVD-grown graphene](https://doi.org/10.1088/2053-1583/ac6cf3)
