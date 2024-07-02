@@ -1,11 +1,22 @@
 # PyRamanGraphene
 
-## Overview
+## Table of Contents
+- [Overview](#overview)
+- [Features](#features)
+- [Installation](#installation)
+- [Usage](#usage)
+  - [1. Import Libraries](#1-import-libraries)
+  - [2. Define Peak Ranges](#2-define-peak-ranges)
+  - [3. Load and Parse Spectra Data](#3-load-and-parse-spectra-data)
+  - [4. Fit and Plot Results](#4-fit-and-plot-results)
+- [Contributing](#contributing)
+- [License](#license)
+- [References](#references)
 
+## Overview
 PyRamanGraphene is a Python package designed for analyzing Raman spectra data, specifically tailored for graphene materials. This repository provides tools to read, normalize, fit peaks, and visualize Raman spectra, focusing on the D, G, and 2D peaks typical in graphene characterization.
 
 ## Features
-
 - **Data Handling**: Efficiently read and parse Raman spectra data.
 - **Normalization**: Normalize spectra based on the G-peak intensity.
 - **Peak Fitting**: Fit 2D peaks using Pseudo-Voigt and Lorentzian models.
@@ -38,12 +49,13 @@ from lmfit.models import LorentzianModel, PseudoVoigtModel
 ### 2. Define Peak Ranges
 Define peak ranges for D, G, and 2D peaks:
 
+```markdown
 GRAPHENEPEAKS = [
     {"prefix": "D", "range": {"min": 1290.0, "max": 1420.0}},
     {"prefix": "G", "range": {"min": 1480.0, "max": 1700.0}},
     {"prefix": "twoD", "range": {"min": 2580.0, "max": 2790.0}},
 ]
-
+```
 
 ### 3. Load and Parse Spectra Data
 Load Raman spectra data from file and prepare it for analysis:
@@ -51,12 +63,12 @@ Load Raman spectra data from file and prepare it for analysis:
 file_path = "./Data/RawData/SampleMapSpectrum.txt"
 
 *  Read Raman shift values and spectra into a DataFrame
-*  Normalize spectra based on G peak intensity
-*  Fit 2D peak using specified models
+*  Correct the Baseline and Normalize the spectra based on G peak intensity
+*  Fit the peaks using specified models
 
 
 ### 4. Fit and Plot Results
-Fit 2D peaks using Pseudo-Voigt and Lorentzian models, then visualize results:
+Fit the peaks using Pseudo-Voigt and Lorentzian models, then visualize results:
 
 * Fit each spectrum individually using defined models
 * Calculate average spectra (raw and fitted)
