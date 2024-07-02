@@ -19,7 +19,9 @@ To install PyRamanGraphene, clone the repository from GitHub:
 
 ```bash
 git clone https://github.com/EmrahDURSUN/PyRamanGraphene.git
-```bash
+```
+
+
 ## Usage
 ### 1. Import Libraries
 
@@ -31,3 +33,45 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 from lmfit.models import LorentzianModel, PseudoVoigtModel
+```
+ 
+### 2. Define Peak Ranges
+Define peak ranges for D, G, and 2D peaks:
+
+GRAPHENEPEAKS = [
+    {"prefix": "D", "range": {"min": 1290.0, "max": 1420.0}},
+    {"prefix": "G", "range": {"min": 1480.0, "max": 1700.0}},
+    {"prefix": "twoD", "range": {"min": 2580.0, "max": 2790.0}},
+]
+
+
+### 3. Load and Parse Spectra Data
+Load Raman spectra data from file and prepare it for analysis:
+
+file_path = "./Data/RawData/1615_rtAC_hotAc.txt"
+
+*  Read Raman shift values and spectra into a DataFrame
+*  Normalize spectra based on G peak intensity
+*  Fit 2D peak using specified models
+
+
+### 4. Fit and Plot Results
+Fit 2D peaks using Pseudo-Voigt and Lorentzian models, then visualize results:
+
+* Fit each spectrum individually using defined models
+* Calculate average spectra (raw and fitted)
+* Plot average raw and fitted spectra for Pseudo-Voigt and Lorentzian fits
+
+Example
+Provide a brief example demonstrating how to use PyRamanGraphene with sample data:
+`Example code snippet demonstrating usage`
+
+Contributing
+Contributions to PyRamanGraphene are welcome! If you have suggestions, bug reports, or would like to add features, please fork the repository and submit a pull request.
+
+License
+Specify the license under which PyRamanGraphene is distributed.
+
+References
+[Data Science for Raman Spectroscopy - A Practical Example](https://github.com/nicocopez/Data-Science-for-Raman-spectroscopy-a-practical-example/blob/main/Workshop%20ML%20with%20Python%20-%20DS%20for%20Raman%20spectroscopy%20-%20An%20example%20by%20NCL.ipynb)
+[International interlaboratory comparison of Raman spectroscopic analysis of CVD-grown graphene](https://doi.org/10.1088/2053-1583/ac6cf3)
